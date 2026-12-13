@@ -43,6 +43,8 @@ The notebook runs on **Google Colab**. Open `xG.ipynb` and select *Runtime > Run
 pip install statsbombpy mplsoccer scikit-learn
 ```
 
+**Google Drive access:** the notebook mounts Google Drive (`drive.mount`) to save its intermediate files, so Colab will ask you to authorise access to **your own** Drive. All files are written to `/content/drive/MyDrive/CW2_xG/` (shots, cleaned data, features, figures, `xg_features.py`, `predict_xg.py` and the saved model), and the folders are created automatically. On the first run, the shots are downloaded from StatsBomb, which takes several minutes; the following runs reuse the saved files.
+
 ## Using the saved model
 
 ```python
