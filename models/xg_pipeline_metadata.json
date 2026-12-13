@@ -1,0 +1,45 @@
+{
+  "model": "LogisticRegression",
+  "trained_on": "2026-12-10",
+  "n_shots": 12832,
+  "n_goals": 1165,
+  "competitions": [
+    "African Cup of Nations 2023",
+    "Copa America 2024",
+    "FIFA World Cup 1958",
+    "FIFA World Cup 1962",
+    "FIFA World Cup 1970",
+    "FIFA World Cup 1974",
+    "FIFA World Cup 1986",
+    "FIFA World Cup 1990",
+    "FIFA World Cup 2018",
+    "FIFA World Cup 2022",
+    "UEFA Euro 2020",
+    "UEFA Euro 2024",
+    "UEFA Women's Euro 2022",
+    "UEFA Women's Euro 2025",
+    "Women's World Cup 2019",
+    "Women's World Cup 2023"
+  ],
+  "raw_columns": [
+    "location",
+    "shot_freeze_frame",
+    "shot_key_pass_id",
+    "shot_type",
+    "shot_body_part",
+    "shot_technique",
+    "play_pattern",
+    "under_pressure",
+    "shot_first_time",
+    "shot_one_on_one",
+    "shot_aerial_won",
+    "shot_open_goal",
+    "shot_follows_dribble"
+  ],
+  "sklearn_version": "1.6.1",
+  "test_metrics": {
+    "roc_auc": 0.787,
+    "log_loss": 0.2537,
+    "brier": 0.0705
+  }
+}
