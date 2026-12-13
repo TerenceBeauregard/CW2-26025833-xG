@@ -1,6 +1,6 @@
 {
   "model": "LogisticRegression",
-  "trained_on": "2026-12-10",
+  "trained_on": "2026-12-13",
   "n_shots": 12832,
   "n_goals": 1165,
   "competitions": [

@@ -1,4 +1,4 @@
-"""Calcul des variables d'un modèle xG à partir de tirs StatsBomb bruts."""
+"""Computes the features of an xG model from raw StatsBomb shots."""
 import numpy as np
 import pandas as pd
 

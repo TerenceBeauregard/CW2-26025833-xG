@@ -4,7 +4,7 @@ import pandas as pd
 
 from xg_features import RAW_COLUMNS
 
-PENALTY_XG = 0.71  # conversion des penalties en match dans nos données (136 sur 192)
+PENALTY_XG = 0.71  # conversion rate of in-match penalties in our data (136 of 192)
 _pipeline = None
 
 
@@ -18,7 +18,7 @@ def load_pipeline(path):
 def predict_xg(shots):
     """Returns the xG of each shot (a dict, a list of dicts, or a DataFrame)."""
     if _pipeline is None:
-        raise RuntimeError("Appelle load_pipeline() avant predict_xg().")
+        raise RuntimeError("Call load_pipeline() before predict_xg().")
     if isinstance(shots, dict):
         shots = [shots]
     shots = pd.DataFrame(shots)
